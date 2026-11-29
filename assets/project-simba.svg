@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-label="Simba Mobile App Project Header">
+  <defs>
+    <linearGradient id="bBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0814"/>
+      <stop offset="100%" stop-color="#1b102e"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="116" rx="12" fill="url(#bBg)" stroke="#4c1d95" stroke-width="1.5"/>
+  <rect x="20" y="20" width="128" height="22" rx="11" fill="#2e1065" stroke="#a855f7"/>
+  <text x="84" y="35" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#e9d5ff">CROSS-PLATFORM</text>
+  <text x="20" y="72" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#f8fafc">SIMBA (SIBITA)</text>
+  <text x="20" y="96" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#c084fc">DART · FLUTTER · C++ · SWIFT · KOTLIN</text>
+  <!-- Mobile Device Silhouette -->
+  <rect x="478" y="24" width="44" height="72" rx="8" fill="#0d0b14" stroke="#a855f7" stroke-width="2"/>
+  <rect x="486" y="34" width="28" height="46" rx="3" fill="#1e1b4b"/>
+  <circle cx="500" cy="88" r="2.5" fill="#22d3ee"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-label="Mindora Project Header">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0814"/>
+      <stop offset="100%" stop-color="#191030"/>
+    </linearGradient>
+    <linearGradient id="mBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="116" rx="12" fill="url(#mBg)" stroke="#4c1d95" stroke-width="1.5"/>
+  <rect x="20" y="20" width="110" height="22" rx="11" fill="#2e1065" stroke="#7c3aed"/>
+  <text x="75" y="35" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#e9d5ff">FLAGSHIP</text>
+  <text x="20" y="72" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#f8fafc" letter-spacing="1">MINDORA</text>
+  <text x="20" y="96" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#c084fc">GO FIBER · REACT TS · POSTGRESQL · RIDGE ML</text>
+  <!-- Decorative Neural / Metric Bars -->
+  <rect x="440" y="64" width="12" height="28" rx="3" fill="#6d28d9"/>
+  <rect x="460" y="50" width="12" height="42" rx="3" fill="#8b5cf6"/>
+  <rect x="480" y="38" width="12" height="54" rx="3" fill="#a855f7"/>
+  <rect x="500" y="28" width="12" height="64" rx="3" fill="url(#mBar)"/>
+  <circle cx="528" cy="30" r="4" fill="#22d3ee">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
