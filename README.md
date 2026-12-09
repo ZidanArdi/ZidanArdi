@@ -58,7 +58,7 @@ learning_objectives:
   - "Deploying practical ML pipelines inside lightweight services"
 ```
 
-> **Building software from data layer to interface.** I enjoy turning structured backend architecture in Go and PostgreSQL into fast, readable web applications with React and TypeScript—while exploring applied machine learning, GIS mapping, and cross-platform development.
+> **Building software from data layer to interface.** I enjoy turning structured backend architecture in Go and PostgreSQL into fast, readable web applications with React and TypeScript while exploring applied machine learning, GIS mapping, and cross-platform development.
 
     </td>
     <td width="40%" align="center" valign="middle">
